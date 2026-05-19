@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌐 LinguaAI — AI-Based Multilingual Language Translation System
 
 > Final Year Major Project | Machine Learning & NLP | Built with Python, Streamlit, and HuggingFace Transformers
@@ -286,3 +287,6 @@ Specialization: Machine Learning & Natural Language Processing
 ## 📄 License
 
 This project is for academic use. Feel free to fork and extend!
+=======
+# language_translator_usingnlp
+>>>>>>> 6b2b51523eed67e43a68a6bb389ce90fec889067
